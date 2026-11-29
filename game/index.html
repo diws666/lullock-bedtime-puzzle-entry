@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0f0a24; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #ui { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
+  #controls { pointer-events: auto; color: #e8e6d0; font-size: 13px; letter-spacing: 0.4px; text-align: center; padding: 0 24px; opacity: 0.85; white-space: nowrap; }
+  #mute { pointer-events: auto; margin-top: 10px; padding: 6px 12px; font-size: 12px; color: #e8e6d0; background: rgba(232,230,208,0.12); border: 1px solid rgba(232,230,208,0.35); border-radius: 14px; cursor: pointer; backdrop-filter: blur(4px); }
+  #mute:hover { background: rgba(232,230,208,0.22); }
+  #mute.off { color: #8a8470; border-color: rgba(138,132,112,0.4); }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lullock: turn each ring until its star-petals settle into the quiet constellation"></canvas>
+<div id="ui">
+  <p id="controls" role="status" aria-live="polite">Drag a ring to turn it · click a ring to select it · ← → / A–D to turn the selected ring</p>
+  <button id="mute" aria-label="mute ambient sound">sound on</button>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
